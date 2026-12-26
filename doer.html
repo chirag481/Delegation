@@ -25,7 +25,7 @@
 </main>
 <script>
   // Paste your web app URL (ends with /exec) between the quotes
-  var API = 'var API = 'https://script.google.com/macros/s/AKfycbzokoOKv-PiY2W0AMpf9IHFUq1uD1vVi4I8pqyrKi225c256FWcExLZO8VKvswzYvQo2g/exec';
+  var API = 'https://script.google.com/macros/s/AKfycbzokoOKv-PiY2W0AMpf9IHFUq1uD1vVi4I8pqyrKi225c256FWcExLZO8VKvswzYvQo2g/exec';
   var KEY = new URLSearchParams(location.hash.slice(1)).get('key') || '';
   function el(id) { return document.getElementById(id); }
   function show(text, ok) { el('msg').textContent = text; el('msg').style.color = ok ? 'green' : '#c00'; }
